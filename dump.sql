@@ -78,13 +78,16 @@ VALUES
 ('Admin User', 'admin@thriftstore.com', '$2y$10$y.0jsgoVs5RLrrBh3LQ/Pe9d7Q0PSjDNsJIov6tS2pJHPyvkbrf/.', 'admin', 'active', NOW(), NOW()),
 ('Customer User', 'user@thriftstore.com', '$2y$10$Mx13cJOCzdFg2jz4W7FjjuToqzVT6cj0S2COmm50XVpXliG2Nw1kq', 'customer', 'active', NOW(), NOW());
 
--- Insert sample products
-INSERT INTO products (id, name, description, price, stock, image, delivery_date, delivery_time, created_at, status)
-VALUES
-(1, 'Vintage Jacket', 'Classic denim jacket from the 90s', 49.99, 10, 'jacket.jpg', '2025-12-10', '14:00:00', NOW(), 'available'),
-(2, 'Leather Boots', 'Brown leather boots in good condition', 79.99, 5, 'boots.jpg', '2025-12-12', '10:00:00', NOW(), 'available'),
-(3, 'Retro Lamp', 'Decorative lamp with retro design', 29.99, 8, 'lamp.jpg', '2025-12-15', '16:30:00', NOW(), 'available');
+-- Add category column to products table
+ALTER TABLE products
+  ADD category VARCHAR(100) DEFAULT 'general' AFTER name;
 
+-- Update sample products with categories
+INSERT INTO products (id, name, category, description, price, stock, image, delivery_date, delivery_time, created_at, status)
+VALUES
+(1, 'Vintage Jacket', 'Clothing', 'Classic denim jacket from the 90s', 49.99, 10, 'jacket.jpg', '2025-12-10', '14:00:00', NOW(), 'available'),
+(2, 'Leather Boots', 'Footwear', 'Brown leather boots in good condition', 79.99, 5, 'boots.jpg', '2025-12-12', '10:00:00', NOW(), 'available'),
+(3, 'Retro Lamp', 'Home Decor', 'Decorative lamp with retro design', 29.99, 8, 'lamp.jpg', '2025-12-15', '16:30:00', NOW(), 'available');
 -- Insert sample orders
 INSERT INTO orders (id, user_id, total_amount, status, created_at)
 VALUES
