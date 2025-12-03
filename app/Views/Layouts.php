@@ -30,7 +30,7 @@
 </div>
 
 <footer style="text-align:center;padding:20px;background:#333;color:#fff;margin-top:30px;">
-    © 2024 Thrift Store
+    © 2025 Thrift Store
 </footer>
 
 </body>

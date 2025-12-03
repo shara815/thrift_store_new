@@ -162,11 +162,11 @@
         <h2>Contact Us</h2>
         <p>📧 Email: owner@thriftstore.com</p>
         <p>📱 Phone: +63 912 345 6789</p>
-        <p>📍 Location: Manila, Philippines</p>
+        <p>📍 Location: Isulan, Sultan Kudarat, Philippines</p>
     </div>
     
     <footer>
-        <p>&copy; 2024 Thrift Store. All rights reserved.</p>
+        <p>&copy; 2025 Thrift Store. All rights reserved.</p>
     </footer>
 </body>
 </html>

@@ -187,7 +187,7 @@
                                     <?php if($product['image']): ?>
                                         <img src="<?= base_url('uploads/' . $product['image']) ?>" alt="<?= $product['name'] ?>">
                                     <?php else: ?>
-                                        <img src="https://via.placeholder.com/60?text=No+Image" alt="No image">
+                                        <img src="<?= base_url('uploads/default.png') ?>" alt="no image">
                                     <?php endif; ?>
                                 </td>
                                 <td><?= $product['name'] ?></td>
