@@ -59,7 +59,9 @@ CREATE TABLE users (
 ALTER TABLE cart
   ADD PRIMARY KEY (id),
   ADD KEY user_id (user_id),
-  ADD KEY product_id (product_id);
+  ADD KEY product_id (product_id),
+    ADD COLUMN updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP AFTER created_at;
+
 
 ALTER TABLE orders
   ADD PRIMARY KEY (id),
